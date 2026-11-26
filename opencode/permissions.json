@@ -17,6 +17,7 @@
     {"action": "shell", "resource": "date +%F", "effect": "allow"},
     {"action": "shell", "resource": "diff *", "effect": "allow"},
     {"action": "shell", "resource": "docker info *", "effect": "allow"},
+    {"action": "shell", "resource": "docker image inspect *", "effect": "allow"},
     {"action": "shell", "resource": "docker ps *", "effect": "allow"},
     {"action": "shell", "resource": "echo *", "effect": "allow"},
     {"action": "shell", "resource": "file *", "effect": "allow"},
