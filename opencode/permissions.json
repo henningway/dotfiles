@@ -35,6 +35,7 @@
     {"action": "shell", "resource": "nl *", "effect": "allow"},
     {"action": "shell", "resource": "playwright-cli *", "effect": "allow"},
     {"action": "shell", "resource": "printf *", "effect": "allow"},
+    {"action": "shell", "resource": "ps -eo pid,ppid,stat,comm", "effect": "allow"},
     {"action": "shell", "resource": "pwd", "effect": "allow"},
     {"action": "shell", "resource": "rg *", "effect": "allow"},
     {"action": "shell", "resource": "sed *", "effect": "allow"},
