@@ -19,6 +19,7 @@
     {"action": "shell", "resource": "docker info *", "effect": "allow"},
     {"action": "shell", "resource": "docker image inspect *", "effect": "allow"},
     {"action": "shell", "resource": "docker ps *", "effect": "allow"},
+    {"action": "shell", "resource": "docker version *", "effect": "allow"},
     {"action": "shell", "resource": "echo *", "effect": "allow"},
     {"action": "shell", "resource": "file *", "effect": "allow"},
     {"action": "shell", "resource": "find *", "effect": "allow"},
