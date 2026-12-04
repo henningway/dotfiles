@@ -4,23 +4,19 @@ My Linux setup, managed with [mise](https://mise.jdx.dev/).
 
 ## Set up a new machine
 
-Prerequisites:
-- Git
-- Zsh
-- [Oh My Zsh](https://ohmyz.sh/)
+Prerequisites: Git and curl.
 
-1. Install [mise](https://mise.jdx.dev/installing-mise.html).
-2. Clone the repo and run bootstrap:
+1. Clone the repo and run the setup script. It installs mise, then runs bootstrap, which installs Zsh and Oh My Zsh, links the dotfiles, installs the global tools, and makes Zsh the login shell:
 
    ```sh
-   git clone https://github.com/henningway/dotfiles.git
-   cd dotfiles
-   "$HOME/.local/bin/mise" bootstrap --only dotfiles,tools
+   git clone https://github.com/henningway/dotfiles.git && sh dotfiles/scripts/setup.sh
    ```
 
-   The absolute path lets bootstrap run before mise is on `PATH`.
+   Bootstrap may ask for your password to install packages and change the login shell.
 
-3. Open a new Zsh shell. The deployed `.zshrc` activates mise. Put machine-specific shell settings in `~/.zshrc.custom` if needed.
+2. Log out and back in.
+
+Put machine-specific shell settings in `~/.zshrc.custom` if needed.
 
 Optional: [`zsh-autosuggestions`](https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md#oh-my-zsh). The shell loads it only when it is installed.
 

@@ -144,8 +144,9 @@ export EDITOR='nvim'
 export VISUAL='program'
 
 # mise (absolute path: works before mise is on PATH)
-if [[ -x "$HOME/.local/bin/mise" ]]; then
-  eval "$("$HOME/.local/bin/mise" activate zsh)"
+mise_bin=$(command -v mise || echo "$HOME/.local/bin/mise")
+if [[ -x "$mise_bin" ]]; then
+  eval "$("$mise_bin" activate zsh)"
 fi
 
 # custom for the machine
