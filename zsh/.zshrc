@@ -68,7 +68,9 @@ HIST_STAMPS="dd/mm/yyyy"
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(docker docker-compose git pip tmux virtualenv z zsh-autosuggestions)
+plugins=(docker docker-compose git herdr mise task z)
+# optional: load autosuggestions only when installed
+[[ -f "${ZSH_CUSTOM:-$ZSH/custom}/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh" ]] && plugins+=(zsh-autosuggestions)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -134,8 +136,6 @@ wti() {
 # useful utils
 alias largefiles='find . -type f -exec wc -l {} + | sort -rn'
 
-# nvim
-export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
 export PATH="$PATH:/home/hschindler/.dotnet/tools"
 export PATH="$PATH:/home/hschindler/.local/bin:"
 
@@ -143,5 +143,10 @@ export PATH="$PATH:/home/hschindler/.local/bin:"
 export EDITOR='nvim'
 export VISUAL='program'
 
+# mise (absolute path: works before mise is on PATH)
+if [[ -x "$HOME/.local/bin/mise" ]]; then
+  eval "$("$HOME/.local/bin/mise" activate zsh)"
+fi
+
 # custom for the machine
-source ~/.zshrc.custom
+[[ -f ~/.zshrc.custom ]] && source ~/.zshrc.custom

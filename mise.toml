@@ -7,3 +7,15 @@ mode = "symlink"
 [dotfiles."~/.config/opencode/opencode.json/shared-permissions"]
 source = "opencode/permissions.json"
 merge = true
+
+[dotfiles."~/.zshrc"]
+source = "zsh/.zshrc"
+mode = "symlink"
+
+[dotfiles."~/.config/herdr/config.toml"]
+source = "herdr/config.toml"
+mode = "symlink"
+
+[dotfiles."~/.config/mise/config.toml"]
+source = "mise/config.toml"
+mode = "symlink"

@@ -1,0 +1,11 @@
+[tools]
+fzf = "latest"
+herdr = "latest"
+neovim = "latest"
+node = "latest"
+pnpm = "latest"
+ripgrep = "latest"
+uv = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node", "pnpm"]
