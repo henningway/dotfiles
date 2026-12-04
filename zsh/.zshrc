@@ -136,8 +136,7 @@ wti() {
 # useful utils
 alias largefiles='find . -type f -exec wc -l {} + | sort -rn'
 
-export PATH="$PATH:/home/hschindler/.dotnet/tools"
-export PATH="$PATH:/home/hschindler/.local/bin:"
+export PATH="$PATH:$HOME/.local/bin"
 
 # other
 export EDITOR='nvim'
