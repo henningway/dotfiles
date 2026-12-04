@@ -1,5 +1,14 @@
 min_version = "2026.10.8"
 
+[bootstrap.packages]
+zsh = "latest"
+
+[bootstrap.repos]
+"~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
+
+[bootstrap.user]
+login_shell = "zsh"
+
 [dotfiles."~/.config/nvim"]
 source = "nvim"
 mode = "symlink"
