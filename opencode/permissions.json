@@ -144,6 +144,7 @@
     {"action": "read", "resource": "*.env.example", "effect": "allow"},
     {"action": "read", "resource": "~/.agents/*", "effect": "allow"},
     {"action": "read", "resource": "~/.config/opencode/AGENTS.md", "effect": "allow"},
+    {"action": "read", "resource": "~/.config/secrets/*", "effect": "deny"},
     {"action": "edit", "resource": "*", "effect": "allow"},
     {"action": "edit", "resource": "*.env", "effect": "deny"},
     {"action": "edit", "resource": "*.env.*", "effect": "deny"},
