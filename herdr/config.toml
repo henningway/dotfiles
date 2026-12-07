@@ -4,6 +4,8 @@ onboarding = false
 status_indicators = "symbols"
 
 [keys]
+navigate_workspace_up = ["up", "k"]
+navigate_workspace_down = ["down", "j"]
 prefix = "ctrl+space"
 split_vertical = "prefix+|"
 
