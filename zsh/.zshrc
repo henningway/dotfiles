@@ -110,7 +110,7 @@ alias v='xclip -o'
 # git: interactive checkout
 alias gcoi="git checkout \$(git branch -a -vv --sort=-committerdate | fzf --header 'git checkout' | awk '{print \$1}' | sed 's#remotes/origin/##' | xargs)"
 
-# git: cd to workspace
+# git: cd to worktree
 wt() {
   local dir
   dir=$(git worktree list --porcelain \
@@ -125,12 +125,25 @@ wt() {
   fi
 }
 
+# git: switch to worktree interactively
 wti() {
   local selected
   selected=$(git worktree list | fzf --height 40% --reverse)
   if [ -n "$selected" ]; then
     cd "$(echo "$selected" | awk '{print $1}')" || return
   fi
+}
+
+# herdr: switch to workspace interactively
+hwi() {
+    local selected
+    selected=$(
+        herdr workspace list |
+            jq -r '.result.workspaces[] | [.workspace_id, .label] | @tsv' |
+            fzf --height 40% --reverse --delimiter=$'\t' --with-nth=2..
+    ) || return 0
+
+    herdr workspace focus "${selected%%$'\t'*}"
 }
 
 # useful utils
