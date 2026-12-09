@@ -6,7 +6,9 @@ status_indicators = "symbols"
 [keys]
 navigate_workspace_up = ["up", "k"]
 navigate_workspace_down = ["down", "j"]
+next_agent = ["alt+shift+j", "alt+shift+down"]
 prefix = "ctrl+space"
+previous_agent = ["alt+shift+k", "alt+shift+up"]
 split_vertical = "prefix+|"
 
 [ui.toast]

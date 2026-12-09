@@ -5,6 +5,7 @@
     { "action": "jira_jira_get_issue", "resource": "*", "effect": "allow" },
     { "action": "jira_jira_search", "resource": "*", "effect": "allow" },
     { "action": "confluence_*", "resource": "*", "effect": "ask" },
+    { "action": "confluence_confluence_get_page_children", "resource": "*", "effect": "allow" },
     { "action": "opencode_list_mcp_resources", "resource": "*", "effect": "ask" },
     { "action": "opencode_list_mcp_resources", "resource": "jira", "effect": "allow" },
     { "action": "opencode_list_mcp_resources", "resource": "confluence", "effect": "allow" },
