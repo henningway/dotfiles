@@ -24,6 +24,7 @@
     {"action": "shell", "resource": "docker version *", "effect": "allow"},
     {"action": "shell", "resource": "docker --version", "effect": "allow"},
     {"action": "shell", "resource": "echo *", "effect": "allow"},
+    {"action": "shell", "resource": "fc-list *", "effect": "allow"},
     {"action": "shell", "resource": "file *", "effect": "allow"},
     {"action": "shell", "resource": "find *", "effect": "allow"},
     {"action": "shell", "resource": "find *-delete*", "effect": "ask"},
